@@ -9,7 +9,7 @@ python greet.py World
 # -> Hello, World!
 ```
 
-## Runing the tests
+## Running the tests
 
 ```bash
 python -m pytest
